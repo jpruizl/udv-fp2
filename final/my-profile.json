@@ -1,0 +1,13 @@
+{
+  "estudiantes": [
+    {
+      "nombre": "Juan Pablo",
+      "apellido": "Ruiz",
+      "edad": 52,
+      "carrera": "Ingeniería en Sistemas",
+      "curso": "Fundamentos de Programación 2",
+      "semestre": 2
+    }
+  ]
+}
+
